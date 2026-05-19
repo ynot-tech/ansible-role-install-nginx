@@ -1,0 +1,23 @@
+---
+galaxy_info:
+  author: ynot-tech
+  role_name: install_nginx
+  description: Install and configure nginx web server
+  company: none
+  license: MIT
+
+  min_ansible_version: "2.9"
+
+  platforms:
+    - name: Ubuntu
+      versions:
+        - focal
+        - jammy
+
+  galaxy_tags:
+    - nginx
+    - webserver
+    - ubuntu
+    - devops
+
+dependencies: []
